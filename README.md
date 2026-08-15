@@ -62,7 +62,7 @@ SMOTE (Synthetic Minority Over-sampling Technique) was applied to the training d
 
 Users enter X, Y, and Z sensor readings into the web application.
 
-![Sensor Input](screenshots/home.png)
+![Sensor Input](screenshots/homepage.png)
 
 ### Error Detected
 
