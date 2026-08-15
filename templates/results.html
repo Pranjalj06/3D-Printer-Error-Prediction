@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prediction Result</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding-top: 70px;
+            background-color: white;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 30px;
+        }
+
+        .result-box {
+            display: inline-block;
+            padding: 30px 38px;
+            background-color: #d9edf7;
+            border: 3px solid #31708f;
+            border-radius: 15px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .back-button {
+            display: block;
+            margin-top: 30px;
+            text-decoration: none;
+            color: white;
+            background-color: #31708f;
+            padding: 15px 20px;
+            font-size: 24px;
+        }
+
+        .back-button:hover {
+            background-color: #245269;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Prediction Result</h1>
+
+    <div class="result-box">
+        {% if prediction == 1 %}
+            ⚠️ Error Detected
+        {% else %}
+            ✅ No Error Detected
+        {% endif %}
+    </div>
+
+    <a href="/" class="back-button">← Back</a>
+
+</body>
+</html>
