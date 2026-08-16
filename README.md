@@ -120,7 +120,7 @@ The system confirms when the supplied sensor readings are classified as normal.
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
+git clone (https://github.com/Pranjalj06/3D-Printer-Error-Prediction.git)
 cd 3d-printer-error-prediction
 ```
 
