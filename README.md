@@ -4,6 +4,11 @@ A Machine Learning-based web application that predicts whether an error is likel
 
 The project analyzes ADXL345 sensor data, compares multiple machine learning classification algorithms, handles class imbalance using SMOTE, and provides real-time predictions through a Flask-based web interface.
 
+## Live Demo
+
+The deployed web application is available here:
+https://pranjalj06.pythonanywhere.com/
+
 ## Features
 
 - Predicts potential 3D printer errors using X, Y, and Z sensor readings
@@ -120,8 +125,8 @@ The system confirms when the supplied sensor readings are classified as normal.
 ### 1. Clone the Repository
 
 ```bash
-git clone (https://github.com/Pranjalj06/3D-Printer-Error-Prediction.git)
-cd 3d-printer-error-prediction
+git clone https://github.com/Pranjalj06/3D-Printer-Error-Prediction.git
+cd 3D-Printer-Error-Prediction
 ```
 
 ### 2. Create a Virtual Environment
@@ -172,7 +177,6 @@ http://127.0.0.1:5000
 - Add real-time monitoring and visualization
 - Store prediction history for analysis
 - Improve model evaluation with additional sensor data
-- Deploy the application to a cloud platform
 - Develop an automated alert system for detected errors
 
 ## Disclaimer
